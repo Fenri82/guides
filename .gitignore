@@ -1,0 +1,7 @@
+# Sensitive configuration files
+nextdns-link.conf
+.env
+.env.*
+!.env.example
+*.secret
+*.key
