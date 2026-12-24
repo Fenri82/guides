@@ -1,0 +1,12 @@
+# NextDNS Linked IP configuration
+#
+# Replace the placeholder URL with your actual Linked IP
+# update URL obtained from https://my.nextdns.io/
+#
+# Installation path: /etc/nextdns-link.conf
+# Required ownership: root:root
+# Required permissions: 600
+#
+# WARNING: Never publish or commit your actual update URL.
+
+url = "https://link-ip.nextdns.io/PROFILE_ID/UPDATE_TOKEN"
