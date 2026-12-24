@@ -1,0 +1,14 @@
+#!/bin/bash
+
+case "$2" in
+    up|down|vpn-up|vpn-down|dhcp4-change|connectivity-change)
+        if curl -4 -fsS \
+            --connect-timeout 5 \
+            --max-time 10 \
+            --config /etc/nextdns-link.conf >/dev/null 2>&1; then
+            logger -t nextdns-link "Linked IP updated"
+        else
+            logger -t nextdns-link "Linked IP update failed"
+        fi
+        ;;
+esac
