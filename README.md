@@ -63,8 +63,14 @@ each solution for their own environment.
 
 ## Licence
 
-This repository is licensed under the MIT Licence.
-See the [LICENSE](./LICENSE) file for details.
+- Scripts and configuration files are licensed under the
+  [GNU General Public License v3.0](./LICENSE).
+- Documentation and guides are licensed under the
+  [Creative Commons Attribution-ShareAlike 4.0 International
+  Licence](https://creativecommons.org/licenses/by-sa/4.0/).
+
+You are free to use, modify and redistribute the content
+under the terms of the respective licences.
 
 ---
 
